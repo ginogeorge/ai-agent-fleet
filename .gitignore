@@ -1,0 +1,13 @@
+.env
+.env.*
+*.pem
+*.key
+settings.local.json
+__pycache__/
+*.pyc
+.venv/
+.DS_Store
+.idea/
+.vscode/
+# a fleet you build inside this folder while trying it out
+/my-fleet/
